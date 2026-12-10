@@ -1,8 +1,0 @@
-# Ilk program
-yazdir(merhaba)
-yazdir(!sin30)            # ! : yazi degil, hesaplanacak ifade
-x = 16
-yazdir(kok:, !karekok16)
-yazdir(kare:, !x * x)
-yazdir(!us(2, 10) + 1)
-yazdir("virgullu, metin", !pi)
